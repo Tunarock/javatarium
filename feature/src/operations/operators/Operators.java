@@ -1,4 +1,4 @@
-package operators;
+package operations.operators;
 
 public class Operators {
 
